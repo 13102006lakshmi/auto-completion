@@ -1,0 +1,8 @@
+import matplotlib.pyplot as plt
+plt.plot()
+      matplotlib.pyplot.plot(*args, **kwargs)
+      plot(x, y)
+      plot(x, y, color)
+      plot(x)
+      plot(x, y, label='_nolegend_')
+      plot(x, y, color, label='_nolegend_')
